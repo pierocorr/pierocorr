@@ -21,6 +21,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-neon.svg?color_snake=#22d3ee&color_dots=#161b22,#3b1d6e,#6d28d9,#a78bfa,#f472b6&color_dot_border=#0d1117
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
@@ -52,7 +53,7 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
       - name: Fetch last 7 days of contributions
         env:
@@ -64,49 +65,12 @@ jobs:
           echo "DAYS=$DAYS" >> "$GITHUB_ENV"
 
       - name: Generate weekly.svg
-        run: |
-          python3 << 'PYEOF'
-          import json, os
-          from datetime import datetime
-
-          data = json.loads(os.environ["DAYS"])
-          counts = [d["contributionCount"] for d in data]
-          max_c = max(counts) if max(counts) > 0 else 1
-          bar_w, gap, max_h, height = 60, 20, 90, 160
-          width = len(counts) * (bar_w + gap) + gap
-          letters = ["L", "M", "X", "J", "V", "S", "D"]
-
-          svg = f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg">'
-          svg += f'<rect width="{width}" height="{height}" fill="#000000"/>'
-
-          for i, d in enumerate(data):
-              c = d["contributionCount"]
-              weekday = datetime.strptime(d["date"], "%Y-%m-%d").weekday()
-              label = letters[weekday]
-              h = max(int((c / max_c) * max_h), 4)
-              x = gap + i * (bar_w + gap)
-              y_full = height - 30 - h
-              svg += (
-                  f'<rect x="{x}" y="{height - 30}" width="{bar_w}" height="0" fill="#ffffff">'
-                  f'<animate attributeName="height" from="0" to="{h}" dur="0.8s" begin="{i * 0.1}s" fill="freeze"/>'
-                  f'<animate attributeName="y" from="{height - 30}" to="{y_full}" dur="0.8s" begin="{i * 0.1}s" fill="freeze"/>'
-                  f'</rect>'
-              )
-              svg += (
-                  f'<text x="{x + bar_w / 2}" y="{height - 10}" text-anchor="middle" '
-                  f'font-family="Georgia, serif" font-size="11" fill="#8a8a8a">{label}</text>'
-              )
-
-          svg += "</svg>"
-
-          with open("weekly.svg", "w") as f:
-              f.write(svg)
-          PYEOF
+        run: python3 .github/scripts/weekly.py
 
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add weekly.svg
+          git add assets/weekly.svg
           git commit -m "update weekly activity" || echo "nothing to commit"
           git push

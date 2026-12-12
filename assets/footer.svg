@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160">
+<defs>
+  <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" x2="500" spreadMethod="repeat">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset="0.33" stop-color="#22d3ee"/><stop offset="0.66" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="cl"><rect width="1000" height="160" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#cl)">
+<rect width="1000" height="160" fill="#0d1117"/>
+<path d="M0 110 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 q 62.5 -14 125.0 0 t 125.0 0 V 160 H 0 Z" fill="url(#w1)" opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 0" to="-250 0" dur="7s" repeatCount="indefinite"/></path>
+<path d="M0 122 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 q 83.3325 -18 166.665 0 t 166.665 0 V 160 H 0 Z" fill="url(#w1)" opacity="0.28"><animateTransform attributeName="transform" type="translate" from="-333.33 0" to="0 0" dur="9s" repeatCount="indefinite"/></path>
+<path d="M0 136 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 V 160 H 0 Z" fill="url(#w1)" opacity="0.55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-200 0" dur="5s" repeatCount="indefinite"/></path>
+<text x="500" y="62" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="url(#tg)">¡GRACIAS POR VISITAR!
+  <animate attributeName="opacity" values="0.75;1;0.75" dur="3s" repeatCount="indefinite"/></text>
+<text x="500" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8b949e">// hecho con café y código</text>
+</g>
+</svg>

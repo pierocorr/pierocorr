@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+  <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="hot" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="40" y="46" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Últimos 7 días</text>
+<text x="40" y="66" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">// contribuciones diarias</text>
+<text x="960" y="50" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="url(#tt)">0</text>
+<text x="960" y="68" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">en total</text>
+
+  <rect x="40.0" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="40.0" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="85.0" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.10s" fill="freeze"/></text>
+  <text x="85.0" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Dom</text>
+  <text x="85.0" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">06/12</text>
+  <rect x="178.3" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="178.3" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="223.3" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.22s" fill="freeze"/></text>
+  <text x="223.3" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Lun</text>
+  <text x="223.3" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">07/12</text>
+  <rect x="316.7" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="316.7" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.54s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.54s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="361.7" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.34s" fill="freeze"/></text>
+  <text x="361.7" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Mar</text>
+  <text x="361.7" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">08/12</text>
+  <rect x="455.0" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="455.0" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="500.0" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.46s" fill="freeze"/></text>
+  <text x="500.0" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Mié</text>
+  <text x="500.0" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">09/12</text>
+  <rect x="593.3" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="593.3" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="638.3" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.58s" fill="freeze"/></text>
+  <text x="638.3" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Jue</text>
+  <text x="638.3" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">10/12</text>
+  <rect x="731.7" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="731.7" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="776.7" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.70s" fill="freeze"/></text>
+  <text x="776.7" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Vie</text>
+  <text x="776.7" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">11/12</text>
+  <rect x="870.0" y="100" width="90" height="140" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <rect x="870.0" y="240" width="90" height="0" rx="12" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="1.02s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="1.02s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  </rect>
+  <text x="915.0" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.82s" fill="freeze"/></text>
+  <text x="915.0" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Sáb</text>
+  <text x="915.0" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">12/12</text>
+</svg>
