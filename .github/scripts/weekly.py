@@ -18,7 +18,7 @@ top = max(counts) if counts and max(counts) > 0 else 1
 W, H = 1000, 300
 base_y, max_h = 240, 140
 n = len(data)
-bar_w, gap = 90, (W - 80 - n * 90) / max(n - 1, 1)
+bar_w, gap = 56, (W - 80 - n * 56) / max(n - 1, 1)
 
 bars = ""
 for i, d in enumerate(data):
@@ -27,27 +27,22 @@ for i, d in enumerate(data):
     h = max(c / top * max_h, 6)
     x = 40 + i * (bar_w + gap)
     b = 0.3 + i * 0.12
-    fill = "url(#hot)" if c == top and c > 0 else "url(#bar)"
+    fill = "#f0f6fc" if c == top and c > 0 else "#6e7681"
     bars += f'''
-  <rect x="{x:.1f}" y="{base_y - max_h}" width="{bar_w}" height="{max_h}" rx="12" fill="#ffffff" fill-opacity="0.03"/>
-  <rect x="{x:.1f}" y="{base_y}" width="{bar_w}" height="0" rx="12" fill="{fill}">
+  <rect x="{x:.1f}" y="{base_y - max_h}" width="{bar_w}" height="{max_h}" rx="6" fill="#ffffff" fill-opacity="0.025"/>
+  <rect x="{x:.1f}" y="{base_y}" width="{bar_w}" height="0" rx="6" fill="{fill}">
     <animate attributeName="height" from="0" to="{h:.1f}" dur="1s" begin="{b:.2f}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
     <animate attributeName="y" from="{base_y}" to="{base_y - h:.1f}" dur="1s" begin="{b:.2f}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
   </rect>
-  <text x="{x + bar_w / 2:.1f}" y="{base_y - h - 10:.1f}" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="700" fill="#e6edf3" opacity="0">{c}<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="{b + 0.8:.2f}s" fill="freeze"/></text>
-  <text x="{x + bar_w / 2:.1f}" y="{base_y + 24}" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="600" fill="#c9d1d9">{DAY[dt.weekday()]}</text>
-  <text x="{x + bar_w / 2:.1f}" y="{base_y + 42}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#6e7681">{dt.day:02d}/{dt.month:02d}</text>'''
+  <text x="{x + bar_w / 2:.1f}" y="{base_y - h - 10:.1f}" text-anchor="middle" font-family="{SANS}" font-size="13" fill="#8b949e" opacity="0">{c}<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="{b + 0.8:.2f}s" fill="freeze"/></text>
+  <text x="{x + bar_w / 2:.1f}" y="{base_y + 24}" text-anchor="middle" font-family="{SANS}" font-size="13" fill="#8b949e">{DAY[dt.weekday()]}</text>
+  <text x="{x + bar_w / 2:.1f}" y="{base_y + 42}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#484f58">{dt.day:02d}/{dt.month:02d}</text>'''
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<defs>
-  <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-  <linearGradient id="hot" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
-  <linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="16" fill="#0d1117" stroke="#30363d"/>
-<text x="40" y="46" font-family="{SANS}" font-size="18" font-weight="700" fill="#e6edf3">Últimos 7 días</text>
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="16" fill="#0d1117" stroke="#21262d"/>
+<text x="40" y="46" font-family="{SANS}" font-size="16" font-weight="400" letter-spacing="2" fill="#f0f6fc">Últimos 7 días</text>
 <text x="40" y="66" font-family="{MONO}" font-size="12" fill="#8b949e">// contribuciones diarias</text>
-<text x="{W - 40}" y="50" text-anchor="end" font-family="{SANS}" font-size="30" font-weight="800" fill="url(#tt)">{total}</text>
+<text x="{W - 40}" y="50" text-anchor="end" font-family="{SANS}" font-size="28" font-weight="300" fill="#f0f6fc">{total}</text>
 <text x="{W - 40}" y="68" text-anchor="end" font-family="{MONO}" font-size="12" fill="#8b949e">en total</text>
 {bars}
 </svg>

@@ -1,34 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="393" viewBox="0 0 1000 393">
-<defs><clipPath id="c0"><rect x="157.0" y="72" width="0" height="22"><animate attributeName="width" from="0" to="56.0" dur="0.40s" begin="0.75s" fill="freeze"/></rect></clipPath>
-<clipPath id="c1"><rect x="157.0" y="161" width="0" height="22"><animate attributeName="width" from="0" to="119.0" dur="0.71s" begin="2.14s" fill="freeze"/></rect></clipPath>
-<clipPath id="c2"><rect x="157.0" y="223" width="0" height="22"><animate attributeName="width" from="0" to="173.0" dur="1.04s" begin="3.73s" fill="freeze"/></rect></clipPath>
-<clipPath id="c3"><rect x="157.0" y="285" width="0" height="22"><animate attributeName="width" from="0" to="128.0" dur="0.77s" begin="5.64s" fill="freeze"/></rect></clipPath>
-
-  <linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="384" viewBox="0 0 1000 384">
+<defs><clipPath id="c0"><rect x="58.0" y="68" width="0" height="22"><animate attributeName="width" from="0" to="56.0" dur="0.40s" begin="0.75s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="58.0" y="156" width="0" height="22"><animate attributeName="width" from="0" to="119.0" dur="0.71s" begin="2.14s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="58.0" y="218" width="0" height="22"><animate attributeName="width" from="0" to="173.0" dur="1.04s" begin="3.73s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="58.0" y="280" width="0" height="22"><animate attributeName="width" from="0" to="128.0" dur="0.77s" begin="5.64s" fill="freeze"/></rect></clipPath>
 </defs>
-<rect x="0.5" y="0.5" width="999" height="392" rx="16" fill="#0d1117" stroke="#30363d"/>
-<path d="M16.5 0.5H983.5A16 16 0 0 1 999.5 16.5V44H0.5V16.5A16 16 0 0 1 16.5 0.5Z" fill="#161b22"/>
-<rect x="0" y="43" width="1000" height="1" fill="url(#hl)" opacity="0.6"/>
-<circle cx="26" cy="22" r="6.5" fill="#ff5f57"/><circle cx="48" cy="22" r="6.5" fill="#febc2e"/><circle cx="70" cy="22" r="6.5" fill="#28c840"/>
-<text x="500" y="27" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8b949e">piero@uss: ~ — zsh</text>
-<g opacity="0"><set attributeName="opacity" to="1" begin="0.60s" fill="freeze"/>
-  <text x="40" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15"><tspan fill="#22d3ee">piero@uss</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#8b949e">$ </tspan></text></g>
-<text x="157.0" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#e6edf3" clip-path="url(#c0)">whoami</text>
-<text x="40" y="115" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#e6edf3" font-weight="700" opacity="0">Piero Cordova<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.40s" fill="freeze"/></text>
-<text x="40" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#9da7b3" opacity="0">Estudiante de Ingeniería de Sistemas e Informática · USS<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.52s" fill="freeze"/></text>
-<g opacity="0"><set attributeName="opacity" to="1" begin="1.99s" fill="freeze"/>
-  <text x="40" y="177" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15"><tspan fill="#22d3ee">piero@uss</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#8b949e">$ </tspan></text></g>
-<text x="157.0" y="177" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#e6edf3" clip-path="url(#c1)">cat stack.txt</text>
-<text x="40" y="204" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#9da7b3" opacity="0">Java  ·  JavaScript  ·  Dart  ·  Git  ·  GitHub  ·  VSCode<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.11s" fill="freeze"/></text>
-<g opacity="0"><set attributeName="opacity" to="1" begin="3.58s" fill="freeze"/>
-  <text x="40" y="239" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15"><tspan fill="#22d3ee">piero@uss</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#8b949e">$ </tspan></text></g>
-<text x="157.0" y="239" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#e6edf3" clip-path="url(#c2)">cat aprendiendo.txt</text>
-<text x="40" y="266" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#9da7b3" opacity="0">Programación orientada a objetos, desarrollo web y apps con Dart<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="5.02s" fill="freeze"/></text>
-<g opacity="0"><set attributeName="opacity" to="1" begin="5.49s" fill="freeze"/>
-  <text x="40" y="301" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15"><tspan fill="#22d3ee">piero@uss</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#8b949e">$ </tspan></text></g>
-<text x="157.0" y="301" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#e6edf3" clip-path="url(#c3)">echo $objetivo</text>
-<text x="40" y="328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#9da7b3" opacity="0">Construir proyectos reales y mejorar cada día<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="6.66s" fill="freeze"/></text>
+<rect x="0.5" y="0.5" width="999" height="383" rx="16" fill="#0d1117" stroke="#21262d"/>
+<circle cx="28" cy="24" r="5" fill="none" stroke="#484f58"/><circle cx="46" cy="24" r="5" fill="none" stroke="#484f58"/><circle cx="64" cy="24" r="5" fill="none" stroke="#484f58"/>
+<text x="500" y="28" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#484f58">~/piero</text>
+<rect x="0" y="46" width="1000" height="1" fill="#21262d"/>
+<text x="40" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#484f58" opacity="0">$<set attributeName="opacity" to="1" begin="0.60s" fill="freeze"/></text>
+<text x="58.0" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#f0f6fc" clip-path="url(#c0)">whoami</text>
+<text x="58.0" y="110" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#f0f6fc" opacity="0">Piero Cordova<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.40s" fill="freeze"/></text>
+<text x="58.0" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e" opacity="0">Estudiante de Ingeniería de Sistemas e Informática · USS<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.52s" fill="freeze"/></text>
+<text x="40" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#484f58" opacity="0">$<set attributeName="opacity" to="1" begin="1.99s" fill="freeze"/></text>
+<text x="58.0" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#f0f6fc" clip-path="url(#c1)">cat stack.txt</text>
+<text x="58.0" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e" opacity="0">Java  ·  JavaScript  ·  Dart  ·  Git  ·  GitHub  ·  VSCode<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="3.11s" fill="freeze"/></text>
+<text x="40" y="234" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#484f58" opacity="0">$<set attributeName="opacity" to="1" begin="3.58s" fill="freeze"/></text>
+<text x="58.0" y="234" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#f0f6fc" clip-path="url(#c2)">cat aprendiendo.txt</text>
+<text x="58.0" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e" opacity="0">Programación orientada a objetos, desarrollo web y apps con Dart<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="5.02s" fill="freeze"/></text>
+<text x="40" y="296" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#484f58" opacity="0">$<set attributeName="opacity" to="1" begin="5.49s" fill="freeze"/></text>
+<text x="58.0" y="296" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#f0f6fc" clip-path="url(#c3)">echo $objetivo</text>
+<text x="58.0" y="322" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e" opacity="0">Construir proyectos reales y mejorar cada día<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="6.66s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="7.13s" fill="freeze"/>
-  <text x="40" y="363" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15"><tspan fill="#22d3ee">piero@uss</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#8b949e">$ </tspan></text>
-  <rect x="157.0" y="349" width="9" height="18" fill="#f472b6"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect></g>
+<text x="40" y="358" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#484f58">$</text>
+<rect x="58.0" y="344" width="9" height="18" fill="#f0f6fc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect></g>
 </svg>

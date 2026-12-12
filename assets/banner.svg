@@ -1,79 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#140b26"/></linearGradient>
-  <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="50"/></filter>
-  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
-    <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="40 40" dur="6s" repeatCount="indefinite"/>
-  </pattern>
-  <radialGradient id="fade"><stop offset="0.2" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
-  <mask id="gm"><rect width="1000" height="300" fill="url(#fade)"/></mask>
-  <linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="repeat">
-    <stop offset="0" stop-color="#a78bfa"/><stop offset="0.33" stop-color="#22d3ee"/><stop offset="0.66" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
-    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="6s" repeatCount="indefinite"/>
+  <linearGradient id="sh" gradientUnits="userSpaceOnUse" x1="0" x2="1000" y1="0" y2="0">
+    <stop offset="0" stop-color="#f0f6fc" stop-opacity="0"/><stop offset="0.5" stop-color="#f0f6fc" stop-opacity="0.9"/><stop offset="1" stop-color="#f0f6fc" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1000 0;1000 0" dur="5s" begin="2.5s" repeatCount="indefinite"/>
   </linearGradient>
-  <clipPath id="card"><rect width="1000" height="300" rx="20"/></clipPath>
-  <clipPath id="reveal"><rect x="288.5" y="160" width="0" height="40">
-    <animate attributeName="width" from="0" to="423.0" dur="1.6s" begin="1s" fill="freeze"/></rect></clipPath>
+  <clipPath id="rv"><rect x="323.6" y="140" width="0" height="30"><animate attributeName="width" from="0" to="352.8" dur="1.4s" begin="1s" fill="freeze"/></rect></clipPath>
 </defs>
-<g clip-path="url(#card)">
-  <rect width="1000" height="300" fill="url(#bg)"/>
-  <rect width="1000" height="300" fill="url(#grid)" mask="url(#gm)"/>
-  <g filter="url(#blur)">
-    <circle cx="200" cy="80" r="110" fill="#a78bfa" opacity="0.45"><animate attributeName="cx" values="200;320;200" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="80;200;80" dur="10s" repeatCount="indefinite"/></circle>
-    <circle cx="800" cy="220" r="120" fill="#22d3ee" opacity="0.30"><animate attributeName="cx" values="800;660;800" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="220;90;220" dur="11s" repeatCount="indefinite"/></circle>
-    <circle cx="520" cy="300" r="100" fill="#f472b6" opacity="0.30"><animate attributeName="cx" values="520;420;620;520" dur="16s" repeatCount="indefinite"/></circle>
-  </g>
-  <text x="90" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#a78bfa" opacity="0.28" text-anchor="middle">{ }
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="6s" repeatCount="indefinite"/></text>
-<text x="880" y="80" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#22d3ee" opacity="0.28" text-anchor="middle">&lt;/&gt;
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="7s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="7s" repeatCount="indefinite"/></text>
-<text x="140" y="235" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#f472b6" opacity="0.28" text-anchor="middle">=&gt;
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="5.5s" repeatCount="indefinite"/></text>
-<text x="860" y="230" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#a78bfa" opacity="0.28" text-anchor="middle">( )
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6.5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="6.5s" repeatCount="indefinite"/></text>
-<text x="60" y="150" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#22d3ee" opacity="0.28" text-anchor="middle">;
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="5s" repeatCount="indefinite"/></text>
-<text x="940" y="160" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#f472b6" opacity="0.28" text-anchor="middle">[ ]
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="7.5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="7.5s" repeatCount="indefinite"/></text>
-<text x="230" y="60" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#22d3ee" opacity="0.28" text-anchor="middle">//
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="8s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="8s" repeatCount="indefinite"/></text>
-<text x="770" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#a78bfa" opacity="0.28" text-anchor="middle">&amp;&amp;
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0.12;0.4;0.12" dur="6s" repeatCount="indefinite"/></text>
-
-  <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.2s" fill="freeze"/>
-    <animateTransform attributeName="transform" type="translate" from="0 24" to="0 0" dur="1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
-    <text x="500" y="135" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="4" fill="url(#tg)" filter="url(#glow)">PIERO CORDOVA</text>
-  </g>
-  <text x="288.5" y="186" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#c9d1d9" clip-path="url(#reveal)" textLength="423.0" lengthAdjust="spacingAndGlyphs">&lt; Ingeniería de Sistemas e Informática · USS /&gt;</text>
-  <rect x="288.5" y="170" width="9" height="20" fill="#22d3ee">
-    <animate attributeName="x" from="288.5" to="715.5" dur="1.6s" begin="1s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
-  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.2s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="2.2s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
-  <rect x="346.0" y="226" width="80" height="30" rx="15" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity="0.6"/>
-  <text x="386.0" y="246" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a78bfa">Java</text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.45s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="2.45s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
-  <rect x="442.0" y="226" width="120" height="30" rx="15" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.6"/>
-  <text x="502.0" y="246" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#22d3ee">JavaScript</text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.7s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="2.7s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
-  <rect x="578.0" y="226" width="76" height="30" rx="15" fill="#f472b6" fill-opacity="0.1" stroke="#f472b6" stroke-opacity="0.6"/>
-  <text x="616.0" y="246" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#f472b6">Dart</text></g>
-
-  <rect x="0" y="296" width="1000" height="4" fill="url(#tg)"/>
+<rect x="0.5" y="0.5" width="999" height="259" rx="16" fill="#0d1117" stroke="#21262d"/>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="1.2s" begin="0.2s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="1.2s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  <text x="500" y="122" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="300" letter-spacing="14" fill="#f0f6fc">PIERO CORDOVA</text>
 </g>
-<rect x="0.5" y="0.5" width="999" height="299" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="323.6" y="160" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#8b949e" textLength="352.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#rv)">Ingeniería de Sistemas e Informática · USS</text>
+<rect x="323.6" y="147" width="1.5" height="17" fill="#f0f6fc">
+  <animate attributeName="x" from="323.6" to="680.4" dur="1.4s" begin="1s" fill="freeze"/>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+<rect x="400" y="196" width="0" height="1" fill="#484f58"><animate attributeName="width" from="0" to="200" dur="1s" begin="2.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/></rect>
+<rect x="400" y="196" width="200" height="1" fill="url(#sh)"/>
+<g opacity="0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#484f58" text-anchor="middle" letter-spacing="3">
+  <animate attributeName="opacity" from="0" to="1" dur="1s" begin="2.6s" fill="freeze"/>
+  <text x="500" y="222">JAVA · JAVASCRIPT · DART</text>
+</g>
 </svg>
