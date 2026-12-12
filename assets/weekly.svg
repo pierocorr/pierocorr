@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="#0d1117" stroke="#21262d"/>
 <text x="40" y="46" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="2" fill="#f0f6fc">Últimos 7 días</text>
 <text x="40" y="66" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">// contribuciones diarias</text>
-<text x="960" y="50" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="300" fill="#f0f6fc">0</text>
+<text x="960" y="50" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="300" fill="#f0f6fc">1</text>
 <text x="960" y="68" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">en total</text>
 
   <rect x="40.0" y="100" width="56" height="140" rx="6" fill="#ffffff" fill-opacity="0.025"/>
@@ -46,11 +46,11 @@
   <text x="644.0" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8b949e">Jue</text>
   <text x="644.0" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#484f58">10/12</text>
   <rect x="760.0" y="100" width="56" height="140" rx="6" fill="#ffffff" fill-opacity="0.025"/>
-  <rect x="760.0" y="240" width="56" height="0" rx="6" fill="#6e7681">
-    <animate attributeName="height" from="0" to="6.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
-    <animate attributeName="y" from="240" to="234.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+  <rect x="760.0" y="240" width="56" height="0" rx="6" fill="#f0f6fc">
+    <animate attributeName="height" from="0" to="140.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="y" from="240" to="100.0" dur="1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
   </rect>
-  <text x="788.0" y="224.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8b949e" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.70s" fill="freeze"/></text>
+  <text x="788.0" y="90.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8b949e" opacity="0">1<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.70s" fill="freeze"/></text>
   <text x="788.0" y="264" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8b949e">Vie</text>
   <text x="788.0" y="282" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#484f58">11/12</text>
   <rect x="904.0" y="100" width="56" height="140" rx="6" fill="#ffffff" fill-opacity="0.025"/>
